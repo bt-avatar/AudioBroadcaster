@@ -1,0 +1,22 @@
+idf_component_register(
+    SRC_DIRS
+        "."
+        "APP"
+        "APP/AURACAST"
+        "APP/AUDIO"
+        "APP/UI"
+    INCLUDE_DIRS
+        "."
+        "APP"
+        "APP/AURACAST"
+        "APP/AUDIO"
+        "APP/UI"
+    REQUIRES
+        BSP
+        MYFATFS
+        bt
+        esp_ringbuf
+        nvs_flash
+        example_init
+        example_utils
+    )

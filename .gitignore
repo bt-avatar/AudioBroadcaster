@@ -1,0 +1,34 @@
+# ESP-IDF / build artifacts
+/build/
+**/build/
+*.bin
+*.elf
+*.map
+*.log
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local OS temp files
+.DS_Store
+Thumbs.db
+
+# Generated local config snapshots
+sdkconfig.old
+
+# Optional: keep project source and config files tracked
+# CMakeLists.txt
+# main/
+# components/
+# README.md
+# README_CN.md
+# sdkconfig.defaults
+# partitions*.csv
