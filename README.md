@@ -124,7 +124,3 @@ This project is provided as an open hardware/software prototype for experimentat
 ## Summary
 
 AudioBroadcaster is a practical example of a low-cost, ESP32-based live audio broadcasting system using Auracast and Bluetooth LE Audio. It is especially relevant for guided tours, exhibitions, public speaking, and live instruction scenarios where a single speaker needs to reach multiple listeners in real time.
-
-If the goal is to position this as a product, a natural product description is:
-
-> AudioBroadcaster is a compact Auracast-enabled live microphone transmitter for guided tours, lectures, and public audio broadcasting.
