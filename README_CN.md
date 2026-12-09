@@ -77,9 +77,7 @@ AudioBroadcaster 是一个基于 ESP32-S31 的实时音频广播项目。它通�
 4. 将编码后音频送入 Auracast 广播管线
 5. 广播给附近的受众设备
 
-## 搜索友好的关键词
-
-如果你希望这个仓库更容易在 GitHub 中被检索到，建议包含这些关键词：
+## 关键词
 
 - ESP32 Auracast
 - Bluetooth LE Audio

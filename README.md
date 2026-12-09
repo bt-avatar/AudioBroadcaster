@@ -65,9 +65,7 @@ The project combines the following building blocks:
 
 In practice, the firmware captures audio from the microphone, converts it into a suitable digital stream, encodes it with LC3, and pushes it into the Auracast broadcast pipeline for transmission to nearby receivers.
 
-## Search-friendly project keywords
-
-If you want this repository to be easy to find on GitHub, these are useful keywords:
+## project keywords
 
 - ESP32 Auracast
 - Bluetooth LE Audio
